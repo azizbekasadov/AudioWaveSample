@@ -33,7 +33,7 @@
 		5DBFCA462F759AE200D05F7F /* Exceptions for "AudioWaveSample" folder in "AudioWaveSample" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
-				Info.plist,
+				resources/Info.plist,
 			);
 			target = 5DBFCA1D2F759AE100D05F7F /* AudioWaveSample */;
 		};
@@ -46,16 +46,6 @@
 				5DBFCA462F759AE200D05F7F /* Exceptions for "AudioWaveSample" folder in "AudioWaveSample" target */,
 			);
 			path = AudioWaveSample;
-			sourceTree = "<group>";
-		};
-		5DBFCA372F759AE200D05F7F /* AudioWaveSampleTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = AudioWaveSampleTests;
-			sourceTree = "<group>";
-		};
-		5DBFCA412F759AE200D05F7F /* AudioWaveSampleUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = AudioWaveSampleUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -89,8 +79,6 @@
 			isa = PBXGroup;
 			children = (
 				5DBFCA202F759AE100D05F7F /* AudioWaveSample */,
-				5DBFCA372F759AE200D05F7F /* AudioWaveSampleTests */,
-				5DBFCA412F759AE200D05F7F /* AudioWaveSampleUITests */,
 				5DBFCA1F2F759AE100D05F7F /* Products */,
 			);
 			sourceTree = "<group>";
@@ -143,9 +131,6 @@
 			dependencies = (
 				5DBFCA362F759AE200D05F7F /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				5DBFCA372F759AE200D05F7F /* AudioWaveSampleTests */,
-			);
 			name = AudioWaveSampleTests;
 			packageProductDependencies = (
 			);
@@ -165,9 +150,6 @@
 			);
 			dependencies = (
 				5DBFCA402F759AE200D05F7F /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				5DBFCA412F759AE200D05F7F /* AudioWaveSampleUITests */,
 			);
 			name = AudioWaveSampleUITests;
 			packageProductDependencies = (
@@ -291,17 +273,19 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 7FCTC6DRE7;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = AudioWaveSample/Info.plist;
+				INFOPLIST_FILE = AudioWaveSample/resources/Info.plist;
+				INFOPLIST_KEY_MetalCaptureEnabled = YES;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "$(PRODUCT_NAME) needs access to your microphone to record audio";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.azizbekasadov.AudioWaveSample;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -323,17 +307,19 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 7FCTC6DRE7;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = AudioWaveSample/Info.plist;
+				INFOPLIST_FILE = AudioWaveSample/resources/Info.plist;
+				INFOPLIST_KEY_MetalCaptureEnabled = YES;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "$(PRODUCT_NAME) needs access to your microphone to record audio";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.azizbekasadov.AudioWaveSample;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
